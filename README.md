@@ -162,6 +162,4 @@ These adapters consist of a short section of waveguide with aprobe transition co
 5. Know initial settings of controls of the equipments before switching on the supply.
 6. Precautions to be taken while carrying out the measurements. 
 
-**Conclusions:**
-
-Thus,the experiment is studied and verified
+**Conclusions:** Thus,the experiment is studied and verified
