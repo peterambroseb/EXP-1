@@ -45,18 +45,15 @@ A waveguide of suitable length having octal base on the broad wall of the wavegu
 
 <img width="260" height="272" alt="image" src="https://github.com/user-attachments/assets/68f2be6f-9c50-4fad-a89c-ca684c9ea24b" />
 
-
 **The Reflex Klystron :** 
 The reflex klystron, shown in Fig., employs a somewhat different stratagem to  extract energy from an electron beam in the form of microwave oscillation. The anode of the  klystron is a resonant cavity that contains perforated grids to permit accelerated electrons to  pass through and continue their journey. Such electrons are not, however, subsequently  collected by a positive electrode. Rather, they are deflected by a negatively polarized  'reflector' and are thereby caused to fall back into the cavity grids. The operational objective  of the tube is to have such electrons return to the cavity grids at just the fight time to reinforce  the electric oscillatory field appearing across these grids. When this situation exists,  oscillations are excited and sustained in the cavity. Microwave power is coupled out of the cavity by meansof a loop if coaxial cable is used, or simply through an appropriate aperture if  a waveguide is used for delivering the power to the load. After the kinetic energy of the electrons has been given up to the oscillatory field of the cavity, the spent electrons fall back to the positive biased control grid where they are collected, thereby adding to control grid current. If the tube is not oscillating, a relatively high number of electrons are deflected by the retarding field of the reflector with sufficient energy to pass through the cavity grids, thence to be collected by the control grid. However, when oscillations are sustained in the cavity, the falling electrons yield most of their energy to the oscillating electric field appearing across the cavity grids. Such  electrons are subsequently collected by the cavity grids, which in this function behave as the  plate of an ordinary diode. Inasmuch as the spent electrons do not fall into the positive field of the control grid, a profound dip in control-grid current accompanies the onset of oscillation within the cavity. 
 
 <img width="406" height="365" alt="image" src="https://github.com/user-attachments/assets/1838abce-a6be-452b-9d96-de5e55de21c9" />
 
-
 **3.Isolator:** 
 The microwave test bench includes an attenuator, and an isolator. Both of these help to stop the reflected power from reaching the oscillator and pulling the frequency of the cavity and Gunn diode off tune when the load impedance is varied. An isolator is a two port device that transmits microwave or radio frequency power in one direction only. It is used to shield equipment on its input side, from the effects of conditions on its output side; for example, to prevent a microwave source being detuned by a mismatched load. An ideal isolator transmits all the power entering port 1 to port 2, while absorbing all the  power entering port 2. An isolator in a non-reciprocal device, with a non-symmetric matrix. To achieve non-reciprocity, an isolator must necessarily incorporate a non reciprocal material. At microwave frequencies this material is invariably a ferrite which is  biased by a static magnetic field. The ferrite is positioned within the isolator such that the  microwave signal presents it with a rotating magnetic field, with the rotation axis aligned  with the direction of the static bias field. The behavior of the ferrite depends on the sense of  rotation with respect to the bias field, and hence is different for microwave signals travelling in opposite directions. Depending on the exact operating conditions, the signal  travelling in one direction may either be phase-shifted, displaced from the ferrite or absorbed. 
 
 <img width="274" height="275" alt="image" src="https://github.com/user-attachments/assets/d61b2bcb-fe2d-4860-83b8-7f30d4729b2e" />
-
 
 **4.Circulator** 
 A circulator is a passive non-reciprocal three port device in which microwave or  radio frequency power entering any port is transmitted to the next port in rotation only. There  are two types of circulators and their [S] matrices i.e. Clockwise circulator and  Counterclockwisecirculator. 
@@ -65,12 +62,10 @@ A circulator is a passive non-reciprocal three port device in which microwave or
 
    <img width="483" height="236" alt="image" src="https://github.com/user-attachments/assets/bad31613-c960-452f-8fb4-330ce28891e3" />
 
- 
 **Counterclockwise Circulator** 
 
    <img width="464" height="230" alt="image" src="https://github.com/user-attachments/assets/4c643ee4-df91-4596-9815-3b81b1ed2970" />
 
- 
 **5.Attenuator:** 
 Attenuators are required to adjust the power  flowing in a waveguide. Attenuators are of fixed, variable and rotary vane type, i.e. Fixed: Any amount of fixed attenuation can be supplied between 3 to 40 dB. These attenuators are calibrated frequency band. Variable: Variable attenuators provide a convenient means of adjusting power level very accurately.
 
@@ -167,9 +162,6 @@ These adapters consist of a short section of waveguide with aprobe transition co
 5. Know initial settings of controls of the equipments before switching on the supply.
 6. Precautions to be taken while carrying out the measurements. 
 
-
-
 **Conclusions:**
 
 Thus,the experiment is studied and verified
-
